@@ -1,2 +1,1 @@
-# hidden-sky-calibration-20261205
-Blinded institutional calibration of astronomical measurement packets; hidden baseline.
+Hidden Sky blind review. Hidden baseline on Yukon dev. The source contains anonymized measurements for a fixed calibration round.

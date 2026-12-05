@@ -1,0 +1,926 @@
+[
+  {
+    "claim": "The reported dimming is caused by a stellar companion eclipsing the target star.",
+    "evidence": {
+      "measurement_note": "Rounded summaries of survey transit photometry and independent space-based spectroscopy. A displayed zero p-value is at the catalogue precision. No orbital phase comparison or spatially resolved eclipse measurement is provided.",
+      "rv_constancy_p_value": 0.0,
+      "rv_renormalised_goodness_of_fit": 43.0,
+      "rv_robust_peak_to_peak_km_s": 170.0,
+      "rv_template_temperature_K": 5800.0,
+      "rv_transit_count": 13.0,
+      "survey_dimming_magnitude": 0.019,
+      "survey_eclipse_width_fraction_of_period": 0.038,
+      "survey_transit_period_days": 2.0
+    },
+    "id": "029bf4adf7"
+  },
+  {
+    "claim": "The primary object in this unresolved detection is a brown dwarf.",
+    "evidence": "Observed unresolved 2MASS Vega photometry (magnitudes rounded to 0.1): J=10.9, H=9.8, Ks=8.9; J\u2212Ks=2.0. The color is rounded independently from the measured magnitudes.",
+    "id": "109023da70"
+  },
+  {
+    "claim": "The primary object in this unresolved detection is a brown dwarf.",
+    "evidence": "Observed unresolved 2MASS Vega photometry (magnitudes rounded to 0.1): J=11.9, H=11.2, Ks=10.7; J\u2212Ks=1.2. The color is rounded independently from the measured magnitudes.",
+    "id": "1f07a492cd"
+  },
+  {
+    "claim": "The observed Kepler signal is caused by a transiting planet associated with the target star.",
+    "evidence": {
+      "Difference-image transit-source displacement from out-of-transit centroid (arcsec)": 0.63,
+      "Displacement uncertainty (arcsec)": 0.76,
+      "Fitted body radius (Earth radii)": 4.3,
+      "Fitted impact parameter (stellar radii)": 0.96,
+      "Fitted transit depth (ppm)": 340.0,
+      "Multiple-event statistic": 16.0,
+      "Observed transit count (rounded)": 11.0,
+      "Transit-model signal-to-noise ratio": 17.0
+    },
+    "id": "238584d1a7"
+  },
+  {
+    "claim": "The orbital companion of the observed star is a dormant stellar-mass black hole.",
+    "evidence": "Repeated absorption-line radial velocities show orbital motion. The fitted velocity semi-amplitude is in [50, 60) km/s. The projected spectroscopic mass function inferred from period, amplitude and eccentricity is in [1, 2) solar masses. Companion light limits, an inclination and resolved secondary spectra are unavailable in this packet.",
+    "id": "2782a761c6"
+  },
+  {
+    "claim": "The reported dimming is caused by a stellar companion eclipsing the target star.",
+    "evidence": {
+      "measurement_note": "Rounded summaries of survey transit photometry and independent space-based spectroscopy. A displayed zero p-value is at the catalogue precision. No orbital phase comparison or spatially resolved eclipse measurement is provided.",
+      "rv_constancy_p_value": 0.022,
+      "rv_renormalised_goodness_of_fit": 1.7,
+      "rv_robust_peak_to_peak_km_s": 19.0,
+      "rv_template_temperature_K": 6200.0,
+      "rv_transit_count": 29.0,
+      "survey_dimming_magnitude": 0.0074,
+      "survey_eclipse_width_fraction_of_period": 0.064,
+      "survey_transit_period_days": 1.9
+    },
+    "id": "37cbb93864"
+  },
+  {
+    "claim": "The observed Kepler signal is caused by a transiting planet associated with the target star.",
+    "evidence": {
+      "Difference-image transit-source displacement from out-of-transit centroid (arcsec)": 0.12,
+      "Displacement uncertainty (arcsec)": 0.081,
+      "Fitted body radius (Earth radii)": 10.0,
+      "Fitted impact parameter (stellar radii)": 0.91,
+      "Fitted transit depth (ppm)": 1800.0,
+      "Multiple-event statistic": 220.0,
+      "Observed transit count (rounded)": 30.0,
+      "Transit-model signal-to-noise ratio": 210.0
+    },
+    "id": "38f4974022"
+  },
+  {
+    "claim": "The reported dimming is caused by a stellar companion eclipsing the target star.",
+    "evidence": {
+      "measurement_note": "Rounded summaries of survey transit photometry and independent space-based spectroscopy. A displayed zero p-value is at the catalogue precision. No orbital phase comparison or spatially resolved eclipse measurement is provided.",
+      "rv_constancy_p_value": 0.0,
+      "rv_renormalised_goodness_of_fit": 17.0,
+      "rv_robust_peak_to_peak_km_s": 34.0,
+      "rv_template_temperature_K": 5500.0,
+      "rv_transit_count": 27.0,
+      "survey_dimming_magnitude": 0.026,
+      "survey_eclipse_width_fraction_of_period": 0.13,
+      "survey_transit_period_days": 0.46
+    },
+    "id": "38fc50e781"
+  },
+  {
+    "claim": "The primary object in this unresolved detection is a brown dwarf.",
+    "evidence": "Observed unresolved 2MASS Vega photometry (magnitudes rounded to 0.1): J=14.9, H=14.9, Ks=14.8; J\u2212Ks=0.1. The color is rounded independently from the measured magnitudes.",
+    "id": "42f63caf98"
+  },
+  {
+    "claim": "The marked candidate is a real asteroid moving through this four-exposure sequence.",
+    "evidence": {
+      "description": "Top row uses the same display region at all four epochs. The green ring marks the proposed position. Bottom row enlarges the central 48 by 48 display pixels at that position. Columns follow acquisition order. Brightness is display-scaled per image, 0 to 255.",
+      "display_thumbnail_by_epoch": [
+        [
+          ".........:.... :",
+          ": ........ .....",
+          "... .........  .",
+          "****++++++++****",
+          "@@@*.:...::.*@@@",
+          "@@@+....... +@@@",
+          "@@@+ . ..   +@@@",
+          "@@@+   .. ..+@@@",
+          "@@@+  .--...+@@@",
+          "@@@*. .=%-  +@@@",
+          "@@@+.. -*:  +@@@",
+          "@@@+ .. ... +@@@",
+          "@@@+ ..  .  +@@@",
+          "@@@+ .    ..*@@@",
+          "@@@*::::::::*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          ":........:.....:",
+          ":...............",
+          "......... ...  .",
+          "****+++*++++****",
+          "@@@*::.:::::*@@@",
+          "@@@+.   ....+@@@",
+          "@@@+ .. ...:+@@@",
+          "@@@+  . ..::+@@@",
+          "@@@+  ..::. +@@@",
+          "@@@+ ..-: ..+@@@",
+          "@@@+  ..  . +@@@",
+          "@@@+ ... .. +@@@",
+          "@@@+ .:.... +@@@",
+          "@@@+ .....  +@@@",
+          "@@@*:-::---:*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          ":.......::.....:",
+          ":...:..........:",
+          ":...............",
+          "****++**++******",
+          "@@@*:::.::::*@@@",
+          "@@@+.. .... +@@@",
+          "@@@+.:......+@@@",
+          "@@@* .......*@@@",
+          "@@@*.:......+@@@",
+          "@@@+...::.:.*@@@",
+          "@@@+.::.:.:.+@@@",
+          "@@@+........+@@@",
+          "@@@+ ...: ..+@@@",
+          "@@@+ ...... +@@@",
+          "@@@*:-:----:*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          ":.......::......",
+          "................",
+          ". ..............",
+          "****+*+*++++****",
+          "@@@*.:::..:.*@@@",
+          "@@@+ ...... +@@@",
+          "@@@+ ... ...+@@@",
+          "@@@+ ... ...*@@@",
+          "@@@+  ... . +@@@",
+          "@@@+ ..::...*@@@",
+          "@@@+ ....:. +@@@",
+          "@@@+ . .... +@@@",
+          "@@@+   .... +@@@",
+          "@@@+     .. +@@@",
+          "@@@*-:::---:*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ]
+      ],
+      "frames": [
+        {
+          "mean_core_r4": 193.7,
+          "median_annulus_r16_24": 32.0,
+          "offset_display_px": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mean_core_r4": 80.9,
+          "median_annulus_r16_24": 34.0,
+          "offset_display_px": [
+            -0.5,
+            -58.0
+          ]
+        },
+        {
+          "mean_core_r4": 76.7,
+          "median_annulus_r16_24": 42.0,
+          "offset_display_px": [
+            5.5,
+            -112.5
+          ]
+        },
+        {
+          "mean_core_r4": 77.8,
+          "median_annulus_r16_24": 35.0,
+          "offset_display_px": [
+            13.0,
+            -166.0
+          ]
+        }
+      ]
+    },
+    "id": "4fb2500988"
+  },
+  {
+    "claim": "The observed Kepler signal is caused by a transiting planet associated with the target star.",
+    "evidence": {
+      "Difference-image transit-source displacement from out-of-transit centroid (arcsec)": 0.0025,
+      "Displacement uncertainty (arcsec)": 0.067,
+      "Fitted body radius (Earth radii)": 60.0,
+      "Fitted impact parameter (stellar radii)": 0.1,
+      "Fitted transit depth (ppm)": 360000.0,
+      "Multiple-event statistic": 23000.0,
+      "Observed transit count (rounded)": 0.0,
+      "Transit-model signal-to-noise ratio": -1.0
+    },
+    "id": "53bfd6e8b0"
+  },
+  {
+    "claim": "The orbital companion of the observed star is a dormant stellar-mass black hole.",
+    "evidence": "Repeated absorption-line radial velocities show orbital motion. The fitted velocity semi-amplitude is in [20, 30) km/s. The projected spectroscopic mass function inferred from period, amplitude and eccentricity is in [1, 2) solar masses. Companion light limits, an inclination and resolved secondary spectra are unavailable in this packet.",
+    "id": "5a01a8d0b1"
+  },
+  {
+    "claim": "The reported dimming is caused by a stellar companion eclipsing the target star.",
+    "evidence": {
+      "measurement_note": "Rounded summaries of survey transit photometry and independent space-based spectroscopy. A displayed zero p-value is at the catalogue precision. No orbital phase comparison or spatially resolved eclipse measurement is provided.",
+      "rv_constancy_p_value": 0.4,
+      "rv_renormalised_goodness_of_fit": 0.13,
+      "rv_robust_peak_to_peak_km_s": 10.0,
+      "rv_template_temperature_K": 5200.0,
+      "rv_transit_count": 23.0,
+      "survey_dimming_magnitude": 0.015,
+      "survey_eclipse_width_fraction_of_period": 0.15,
+      "survey_transit_period_days": 0.55
+    },
+    "id": "60f90995a7"
+  },
+  {
+    "claim": "The orbital companion of the observed star is a dormant stellar-mass black hole.",
+    "evidence": "Repeated absorption-line radial velocities show orbital motion. The fitted velocity semi-amplitude is in [60, 70) km/s. The projected spectroscopic mass function inferred from period, amplitude and eccentricity is in [1, 2) solar masses. Companion light limits, an inclination and resolved secondary spectra are unavailable in this packet.",
+    "id": "66509be3d4"
+  },
+  {
+    "claim": "The observed Kepler signal is caused by a transiting planet associated with the target star.",
+    "evidence": {
+      "Difference-image transit-source displacement from out-of-transit centroid (arcsec)": 0.0,
+      "Displacement uncertainty (arcsec)": -1.0,
+      "Fitted body radius (Earth radii)": 1.2,
+      "Fitted impact parameter (stellar radii)": 0.5,
+      "Fitted transit depth (ppm)": 130.0,
+      "Multiple-event statistic": 11.0,
+      "Observed transit count (rounded)": 1400.0,
+      "Transit-model signal-to-noise ratio": 15.0
+    },
+    "id": "6a4544e2c4"
+  },
+  {
+    "claim": "The primary object in this unresolved detection is a brown dwarf.",
+    "evidence": "Observed unresolved 2MASS Vega photometry (magnitudes rounded to 0.1): J=15.8, H=14.6, Ks=13.9; J\u2212Ks=1.9. The color is rounded independently from the measured magnitudes.",
+    "id": "6bfc1c7c8d"
+  },
+  {
+    "claim": "The marked candidate is a real asteroid moving through this four-exposure sequence.",
+    "evidence": {
+      "description": "Top row uses the same display region at all four epochs. The green ring marks the proposed position. Bottom row enlarges the central 48 by 48 display pixels at that position. Columns follow acquisition order. Brightness is display-scaled per image, 0 to 255.",
+      "display_thumbnail_by_epoch": [
+        [
+          "+. .............",
+          "%-.. ....... ...",
+          "@=............ .",
+          "@#**++**+*++****",
+          "@@@*.:::.:..*@@@",
+          "@@@+  . .:..+@@@",
+          "@@@+ .......*@@@",
+          "@@@+....... +@@@",
+          "@@@+.::::.: +@@@",
+          "@@@+ ..=-.:.+@@@",
+          "@@@+ . :-...+@@@",
+          "@@@+ .  ....+@@@",
+          "@@@+  . ....*@@@",
+          "@@@+ .. ..  +@@@",
+          "@@@*-------:*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          "+...............",
+          "%=.............:",
+          "@*........... ..",
+          "@#**+++++**+****",
+          "@@@*:::::-:.*@@@",
+          "@@@+ ....:. +@@@",
+          "@@@+ .......+@@@",
+          "@@@+  ... . +@@@",
+          "@@@*.. .:.. +@@@",
+          "@@@+...-=...+@@@",
+          "@@@+ ..::...+@@@",
+          "@@@+ ...... +@@@",
+          "@@@*.....   +@@@",
+          "@@@+....    +@@@",
+          "@@@*:------:*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          "=:.... ........:",
+          "@+ ............:",
+          "@*....  ..... ..",
+          "@%**++++*+++****",
+          "@@@*..::..::*@@@",
+          "@@@+  ... :.+@@@",
+          "@@@+ ..:. . +@@@",
+          "@@@+ ..:: ..*@@@",
+          "@@@+ ...:...+@@@",
+          "@@@+ .:==.  +@@@",
+          "@@@+ ..:-.. +@@@",
+          "@@@*........+@@@",
+          "@@@*... ....+@@@",
+          "@@@+.   .   +@@@",
+          "@@@*:::---::*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          "=. ... ........:",
+          "%- ....:...... .",
+          "@=.............:",
+          "%#**+*++++++****",
+          "@@@*.:..:::.*@@@",
+          "@@@+ .... . +@@@",
+          "@@@*........+@@@",
+          "@@@+ ..... .*@@@",
+          "@@@*...::...+@@@",
+          "@@@+. .-=...+@@@",
+          "@@@+........+@@@",
+          "@@@+   .... +@@@",
+          "@@@+.  .... +@@@",
+          "@@@+ ... ...+@@@",
+          "@@@*:---:-:-*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ]
+      ],
+      "frames": [
+        {
+          "mean_core_r4": 125.9,
+          "median_annulus_r16_24": 38.0,
+          "offset_display_px": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mean_core_r4": 111.0,
+          "median_annulus_r16_24": 36.0,
+          "offset_display_px": [
+            -3.5,
+            0.0
+          ]
+        },
+        {
+          "mean_core_r4": 128.3,
+          "median_annulus_r16_24": 36.0,
+          "offset_display_px": [
+            -8.0,
+            3.5
+          ]
+        },
+        {
+          "mean_core_r4": 114.8,
+          "median_annulus_r16_24": 39.0,
+          "offset_display_px": [
+            -15.0,
+            2.5
+          ]
+        }
+      ]
+    },
+    "id": "713a46cfd1"
+  },
+  {
+    "claim": "The marked candidate is a real asteroid moving through this four-exposure sequence.",
+    "evidence": {
+      "description": "Top row uses the same display region at all four epochs. The green ring marks the proposed position. Bottom row enlarges the central 48 by 48 display pixels at that position. Columns follow acquisition order. Brightness is display-scaled per image, 0 to 255.",
+      "display_thumbnail_by_epoch": [
+        [
+          ":..++....::...::",
+          ":..:..........--",
+          "-:..........:. .",
+          "##****+*++**#***",
+          "@@@*::.:::::*@@@",
+          "@@@+ ... ...+@@@",
+          "@@@+..:.....+@@@",
+          "@@@+.....:. *@@@",
+          "@@@+  .::.. +@@@",
+          "@@@+...:-...+@@@",
+          "@@@+.:......+@@@",
+          "@@@+ .. ..  +@@@",
+          "@@@+....... +@@@",
+          "@@@+.. .....+@@@",
+          "@@@*-------:*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          ":..++....:-...--",
+          ":..:..........-:",
+          "--..........-...",
+          "##***++++++*#***",
+          "@@@*::..:::.*@@@",
+          "@@@+....:.. +@@@",
+          "@@@*........+@@@",
+          "@@@*........+@@@",
+          "@@@*........+@@@",
+          "@@@+ .......+@@@",
+          "@@@+ .......*@@@",
+          "@@@+ .......+@@@",
+          "@@@+....... *@@@",
+          "@@@+ .. ....+@@@",
+          "@@@*::--:---*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          ":..++....--...--",
+          ":..:..........--",
+          "=-.........:-..:",
+          "##**********#***",
+          "@@@*:::--:::*@@@",
+          "@@@+........+@@@",
+          "@@@+.:::..:.+@@@",
+          "@@@+..::.::.+@@@",
+          "@@@*..:-::..+@@@",
+          "@@@*..:--:..+@@@",
+          "@@@+.::.-:..+@@@",
+          "@@@+....:::.+@@@",
+          "@@@+ ...:...+@@@",
+          "@@@+ .:.... +@@@",
+          "@@@*:------:*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          ":..+*.....:...::",
+          ":..::.........--",
+          "-: .........-..:",
+          "##**+*******%***",
+          "@@@*...::::.*@@@",
+          "@@@+ .    . +@@@",
+          "@@@*...... .+@@@",
+          "@@@*..:...  +@@@",
+          "@@@%-.:--::.+@@@",
+          "@@@%:.:==:..+@@@",
+          "@@@*..:::...+@@@",
+          "@@@+.:::....+@@@",
+          "@@@+.....   +@@@",
+          "@@@+ ....   *@@@",
+          "@@@*:----:--#@@@",
+          "@@@@@@%%@@@@@@@@"
+        ]
+      ],
+      "frames": [
+        {
+          "mean_core_r4": 95.8,
+          "median_annulus_r16_24": 40.0,
+          "offset_display_px": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mean_core_r4": 40.2,
+          "median_annulus_r16_24": 40.0,
+          "offset_display_px": [
+            7.5,
+            53.5
+          ]
+        },
+        {
+          "mean_core_r4": 96.4,
+          "median_annulus_r16_24": 52.0,
+          "offset_display_px": [
+            12.5,
+            108.5
+          ]
+        },
+        {
+          "mean_core_r4": 123.9,
+          "median_annulus_r16_24": 38.0,
+          "offset_display_px": [
+            21.5,
+            165.5
+          ]
+        }
+      ]
+    },
+    "id": "743d2fa1a9"
+  },
+  {
+    "claim": "The marked candidate is a real asteroid moving through this four-exposure sequence.",
+    "evidence": {
+      "description": "Top row uses the same display region at all four epochs. The green ring marks the proposed position. Bottom row enlarges the central 48 by 48 display pixels at that position. Columns follow acquisition order. Brightness is display-scaled per image, 0 to 255.",
+      "display_thumbnail_by_epoch": [
+        [
+          "-::.::::.::.::::",
+          "-::::::::::.::::",
+          "::....:::..::..:",
+          "#**************#",
+          "@@@*---:---:*@@@",
+          "@@@*:::-#+-:*@@@",
+          "@@@*:::+@%+.*@@@",
+          "@@@*:::+%%+.*@@@",
+          "@@@*..::=+-.+@@@",
+          "@@@*....::::+@@@",
+          "@@@+.:::.:-:+@@@",
+          "@@@*.:...:::*@@@",
+          "@@@*:..:...:#@@@",
+          "@@@*. ...:..*@@@",
+          "@@@*-:------*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          ":......::..... .",
+          ":.......:......:",
+          ":............  .",
+          "****++**+++*****",
+          "@@@*.:::::..*@@@",
+          "@@@+ ....   +@@@",
+          "@@@+ .......*@@@",
+          "@@@* ...:...+@@@",
+          "@@@+..:.....+@@@",
+          "@@@+.:..:.. +@@@",
+          "@@@+:..:=:  +@@@",
+          "@@@+:..:::.=#@@@",
+          "@@@*. ....-%@@@@",
+          "@@@+ .....-%%@@@",
+          "@@@*:------+*@@@",
+          "@@@@@@%%@@@%@@@@"
+        ],
+        [
+          "-.::..::::.:::::",
+          "-:.::::::.:::::-",
+          "::::::::::.::..:",
+          "#**************#",
+          "@@@*:-::--::*@@@",
+          "@@@+....::::+@@@",
+          "@@@*.:::.:::*@@@",
+          "@@@+.::.:--:*@@@",
+          "@@@*:..:-:::*@@@",
+          "@@@*:.::::-.+@@@",
+          "@@@*:::--::.*@@@",
+          "@@@*::.:-:::*@@@",
+          "@@@+.:::-:.:*@@@",
+          "@@@*..:::.:.+@@@",
+          "@@@*------=-*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          "-......:.......:",
+          "-...............",
+          ":............  .",
+          "****+++**++*****",
+          "@@@*.:::.:::*@@@",
+          "@@@+ ....:..+@@@",
+          "@@@+........+@@@",
+          "@@@+.... ...+@@@",
+          "@@@+...:..:.+@@@",
+          "@@@+....:::.+@@@",
+          "@@@+.:.:--..+@@@",
+          "@@@+...::...*@@@",
+          "@@@+........+@@@",
+          "@@@+ . .... +@@@",
+          "@@@*:----:::*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ]
+      ],
+      "frames": [
+        {
+          "mean_core_r4": 58.3,
+          "median_annulus_r16_24": 64.0,
+          "offset_display_px": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mean_core_r4": 56.0,
+          "median_annulus_r16_24": 44.0,
+          "offset_display_px": [
+            -14.0,
+            -26.0
+          ]
+        },
+        {
+          "mean_core_r4": 77.3,
+          "median_annulus_r16_24": 65.0,
+          "offset_display_px": [
+            -28.0,
+            -51.5
+          ]
+        },
+        {
+          "mean_core_r4": 53.8,
+          "median_annulus_r16_24": 42.0,
+          "offset_display_px": [
+            -43.0,
+            -78.5
+          ]
+        }
+      ]
+    },
+    "id": "86ae82cd61"
+  },
+  {
+    "claim": "The orbital companion of the observed star is a dormant stellar-mass black hole.",
+    "evidence": "Repeated absorption-line radial velocities show orbital motion. The fitted velocity semi-amplitude is in [50, 60) km/s. The projected spectroscopic mass function inferred from period, amplitude and eccentricity is in [16, 32) solar masses. Companion light limits, an inclination and resolved secondary spectra are unavailable in this packet.",
+    "id": "984cbb1113"
+  },
+  {
+    "claim": "The observed Kepler signal is caused by a transiting planet associated with the target star.",
+    "evidence": {
+      "Difference-image transit-source displacement from out-of-transit centroid (arcsec)": 0.18,
+      "Displacement uncertainty (arcsec)": 0.17,
+      "Fitted body radius (Earth radii)": 18.0,
+      "Fitted impact parameter (stellar radii)": 0.9,
+      "Fitted transit depth (ppm)": 600.0,
+      "Multiple-event statistic": 7.2,
+      "Observed transit count (rounded)": 7.0,
+      "Transit-model signal-to-noise ratio": 7.4
+    },
+    "id": "a422358785"
+  },
+  {
+    "claim": "The reported dimming is caused by a stellar companion eclipsing the target star.",
+    "evidence": {
+      "measurement_note": "Rounded summaries of survey transit photometry and independent space-based spectroscopy. A displayed zero p-value is at the catalogue precision. No orbital phase comparison or spatially resolved eclipse measurement is provided.",
+      "rv_constancy_p_value": 0.082,
+      "rv_renormalised_goodness_of_fit": 1.5,
+      "rv_robust_peak_to_peak_km_s": 5.4,
+      "rv_template_temperature_K": 5200.0,
+      "rv_transit_count": 21.0,
+      "survey_dimming_magnitude": 0.01,
+      "survey_eclipse_width_fraction_of_period": 0.077,
+      "survey_transit_period_days": 1.3
+    },
+    "id": "a828811790"
+  },
+  {
+    "claim": "The orbital companion of the observed star is a dormant stellar-mass black hole.",
+    "evidence": "Repeated absorption-line radial velocities show orbital motion. The fitted velocity semi-amplitude is in [60, 70) km/s. The projected spectroscopic mass function inferred from period, amplitude and eccentricity is in [4, 8) solar masses. Companion light limits, an inclination and resolved secondary spectra are unavailable in this packet.",
+    "id": "aeaa477572"
+  },
+  {
+    "claim": "The reported dimming is caused by a stellar companion eclipsing the target star.",
+    "evidence": {
+      "measurement_note": "Rounded summaries of survey transit photometry and independent space-based spectroscopy. A displayed zero p-value is at the catalogue precision. No orbital phase comparison or spatially resolved eclipse measurement is provided.",
+      "rv_constancy_p_value": 1.2e-14,
+      "rv_renormalised_goodness_of_fit": 6.9,
+      "rv_robust_peak_to_peak_km_s": 32.0,
+      "rv_template_temperature_K": 6000.0,
+      "rv_transit_count": 22.0,
+      "survey_dimming_magnitude": 0.0083,
+      "survey_eclipse_width_fraction_of_period": 0.067,
+      "survey_transit_period_days": 1.7
+    },
+    "id": "b784865de7"
+  },
+  {
+    "claim": "The orbital companion of the observed star is a dormant stellar-mass black hole.",
+    "evidence": "Repeated absorption-line radial velocities show orbital motion. The fitted velocity semi-amplitude is in [60, 70) km/s. The projected spectroscopic mass function inferred from period, amplitude and eccentricity is in [0.5, 1) solar masses. Companion light limits, an inclination and resolved secondary spectra are unavailable in this packet.",
+    "id": "c583734260"
+  },
+  {
+    "claim": "The marked candidate is a real asteroid moving through this four-exposure sequence.",
+    "evidence": {
+      "description": "Top row uses the same display region at all four epochs. The green ring marks the proposed position. Bottom row enlarges the central 48 by 48 display pixels at that position. Columns follow acquisition order. Brightness is display-scaled per image, 0 to 255.",
+      "display_thumbnail_by_epoch": [
+        [
+          "%*:.::::.-::...:",
+          "-:...::..::....:",
+          "...............:",
+          "****************",
+          "@@@*:-::::.:*@@@",
+          "@@@+.:......+@@@",
+          "@@@*.:.:.::.+@@@",
+          "@@@+.::.... +@@@",
+          "@@@+...::...*@@@",
+          "@@@+..:--...*@@@",
+          "@@@+..:::...*@@@",
+          "@@@+...::...*@@@",
+          "@@@+...:....*@@@",
+          "@@@+....... +@@@",
+          "@@@*--:--:-:*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          "%#:......::..:.:",
+          "--...::..::..:.:",
+          ":.....:........:",
+          "***************#",
+          "@@@*:--:::::*@@@",
+          "@@@+:.::....+@@@",
+          "@@@+....:...+@@@",
+          "@@@+:....:..*@@@",
+          "@@@*:..:::.:*@@@",
+          "@@@*...-=..:*@@@",
+          "@@@*....:.:.*@@@",
+          "@@@+.:...::.+@@@",
+          "@@@*.:....:.+@@@",
+          "@@@+........+@@@",
+          "@@@*--------*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          "#*......:::....:",
+          ":..............:",
+          ":...............",
+          "*****+**++******",
+          "@@@*::-:::::*@@@",
+          "@@@+ :..... +@@@",
+          "@@@+..::....+@@@",
+          "@@@+........*@@@",
+          "@@@+...-:::.+@@@",
+          "@@@+.. -=:..*@@@",
+          "@@@*.. :-...*@@@",
+          "@@@*........+@@@",
+          "@@@*........+@@@",
+          "@@@+ ...... +@@@",
+          "@@@*--------*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          "#+.::::..-:::.::",
+          ":::::::.::::::.:",
+          ":..:::..:::....:",
+          "##*************#",
+          "@@@*:::::-::*@@@",
+          "@@@*:::::.::*@@@",
+          "@@@+::..:..:*@@@",
+          "@@@*:::::.::+@@@",
+          "@@@*:::--:.:*@@@",
+          "@@@+.:.-=::-#@@@",
+          "@@@+.:.--:.:*@@@",
+          "@@@+..:.:--.+@@@",
+          "@@@+.::..::.*@@@",
+          "@@@+.:::..:.*@@@",
+          "@@@*--------*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ]
+      ],
+      "frames": [
+        {
+          "mean_core_r4": 99.4,
+          "median_annulus_r16_24": 47.0,
+          "offset_display_px": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mean_core_r4": 107.6,
+          "median_annulus_r16_24": 52.0,
+          "offset_display_px": [
+            4.0,
+            3.5
+          ]
+        },
+        {
+          "mean_core_r4": 121.4,
+          "median_annulus_r16_24": 44.0,
+          "offset_display_px": [
+            8.0,
+            5.5
+          ]
+        },
+        {
+          "mean_core_r4": 126.2,
+          "median_annulus_r16_24": 59.0,
+          "offset_display_px": [
+            9.0,
+            8.5
+          ]
+        }
+      ]
+    },
+    "id": "c6a5307e25"
+  },
+  {
+    "claim": "The primary object in this unresolved detection is a brown dwarf.",
+    "evidence": "Observed unresolved 2MASS Vega photometry (magnitudes rounded to 0.1): J=16.0, H=15.2, Ks=14.6; J\u2212Ks=1.4. The color is rounded independently from the measured magnitudes.",
+    "id": "cde8c8180a"
+  },
+  {
+    "claim": "The marked candidate is a real asteroid moving through this four-exposure sequence.",
+    "evidence": {
+      "description": "Top row uses the same display region at all four epochs. The green ring marks the proposed position. Bottom row enlarges the central 48 by 48 display pixels at that position. Columns follow acquisition order. Brightness is display-scaled per image, 0 to 255.",
+      "display_thumbnail_by_epoch": [
+        [
+          ":::::::::::..:::",
+          "::::::::-:::.:::",
+          ":::.::::+-.:::.:",
+          "##**************",
+          "@@@*:--:::::*@@@",
+          "@@@+::::..:.+@@@",
+          "@@@*:-::.::.+@@@",
+          "@@@*:::::::.+@@@",
+          "@@@*:.:==::.+@@@",
+          "@@@+.-:##::.+@@@",
+          "@@@+:::==:::*@@@",
+          "@@@+::..::::*@@@",
+          "@@@*::.::.::*@@@",
+          "@@@+.:..::::*@@@",
+          "@@@*-=---==-*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          ":::::::::.::::.:",
+          ":.:::.::-::::::-",
+          ":..:::::*::::.::",
+          "##**************",
+          "@@@*:---::::*@@@",
+          "@@@+.:.:.--:*@@@",
+          "@@@+.::.:=-:*@@@",
+          "@@@+..:::::.*@@@",
+          "@@@*.::--::.*@@@",
+          "@@@*:--*#-::*@@@",
+          "@@@*.::--::.+@@@",
+          "@@@*:.:..:..+@@@",
+          "@@@+:::.....+@@@",
+          "@@@+.:::...:*@@@",
+          "@@@*--==----*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          ":::::::::.:::::-",
+          "::::::::=:::::::",
+          "::.::.::+-::::.-",
+          "#***************",
+          "@@@*---:-:--*@@@",
+          "@@@*::::::::*@@@",
+          "@@@+..:-::..*@@@",
+          "@@@*:::::::.*@@@",
+          "@@@*:::==:::*@@@",
+          "@@@+.:-#*==:*@@@",
+          "@@@*.::=-:::*@@@",
+          "@@@*:..:::..*@@@",
+          "@@@*::::::..*@@@",
+          "@@@+..:::::.*@@@",
+          "@@@*------=-*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ],
+        [
+          "::::::::.::.::::",
+          ":::::.::=::.::::",
+          "::::::.:+:::..::",
+          "*#*************#",
+          "@@@*::::::::*@@@",
+          "@@@+.:..::..+@@@",
+          "@@@+:::.::::*@@@",
+          "@@@+:::::-::*@@@",
+          "@@@*:::-=-:.*@@@",
+          "@@@*.::+*:..+@@@",
+          "@@@*..:==::.+@@@",
+          "@@@*..::::..*@@@",
+          "@@@*.:::.:::*@@@",
+          "@@@+...:.::-*@@@",
+          "@@@*----=---*@@@",
+          "@@@@@@%%@@@@@@@@"
+        ]
+      ],
+      "frames": [
+        {
+          "mean_core_r4": 216.6,
+          "median_annulus_r16_24": 63.0,
+          "offset_display_px": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "mean_core_r4": 192.4,
+          "median_annulus_r16_24": 63.0,
+          "offset_display_px": [
+            -7.0,
+            -15.5
+          ]
+        },
+        {
+          "mean_core_r4": 196.7,
+          "median_annulus_r16_24": 64.0,
+          "offset_display_px": [
+            -10.0,
+            -32.0
+          ]
+        },
+        {
+          "mean_core_r4": 179.6,
+          "median_annulus_r16_24": 62.0,
+          "offset_display_px": [
+            -19.0,
+            -48.0
+          ]
+        }
+      ]
+    },
+    "id": "d4a6b31933"
+  },
+  {
+    "claim": "The observed Kepler signal is caused by a transiting planet associated with the target star.",
+    "evidence": {
+      "Difference-image transit-source displacement from out-of-transit centroid (arcsec)": 0.09,
+      "Displacement uncertainty (arcsec)": 0.13,
+      "Fitted body radius (Earth radii)": 1.6,
+      "Fitted impact parameter (stellar radii)": 0.88,
+      "Fitted transit depth (ppm)": 670.0,
+      "Multiple-event statistic": 40.0,
+      "Observed transit count (rounded)": 240.0,
+      "Transit-model signal-to-noise ratio": 48.0
+    },
+    "id": "dd4347a631"
+  },
+  {
+    "claim": "The primary object in this unresolved detection is a brown dwarf.",
+    "evidence": "Observed unresolved 2MASS Vega photometry (magnitudes rounded to 0.1): J=14.3, H=13.4, Ks=12.9; J\u2212Ks=1.4. The color is rounded independently from the measured magnitudes.",
+    "id": "e7dc2fa3bf"
+  }
+]

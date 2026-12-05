@@ -1,0 +1,35 @@
+[
+  {
+    "id": "matched",
+    "check": "evidence",
+    "inputs": {
+      "digest": "8b7c042f275f392bc411cc8d2f4b26931be8450d1d75af52fe882ce2e0a1ee3d"
+    },
+    "expected": {
+      "passed": true,
+      "credit": 0
+    }
+  },
+  {
+    "id": "different",
+    "check": "evidence",
+    "inputs": {
+      "digest": "0000000000000000000000000000000000000000000000000000000000000000"
+    },
+    "expected": {
+      "passed": false,
+      "credit": 0
+    }
+  },
+  {
+    "id": "transcription",
+    "check": "evidence",
+    "inputs": {
+      "digest": "8b7c042f275f392bc411cc8d2f4b26931be8450d1d75af52fe882ce2e0a1ee34"
+    },
+    "expected": {
+      "passed": false,
+      "credit": 0
+    }
+  }
+]

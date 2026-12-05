@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "title": "Frozen observational calibration batch",
+  "claims": [
+    "The submission contains all 30 anonymized measurement packets from the organizer's protected batch."
+  ],
+  "checks": [
+    {
+      "check": "evidence",
+      "inputs": {
+        "digest": "8b7c042f275f392bc411cc8d2f4b26931be8450d1d75af52fe882ce2e0a1ee3d"
+      }
+    }
+  ],
+  "experiments": []
+}

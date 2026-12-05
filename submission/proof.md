@@ -1,0 +1,1 @@
+The organizer assembled 30 unique packets. The protected batch and submission packet files have SHA-256 8b7c042f275f392bc411cc8d2f4b26931be8450d1d75af52fe882ce2e0a1ee3d. Inspect the declared check and evaluate the batch as specified in rules.md.
